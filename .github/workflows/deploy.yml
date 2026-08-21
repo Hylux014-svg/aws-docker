@@ -1,0 +1,24 @@
+name: Depoly Infrastructure & Contianer
+run-name: ${{ github.actor }} is testing out GitHub Actions 
+on:
+  push:
+    branches:["main"]
+jobs:
+  validate:
+    name: my-tasks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check code
+        uses: action/Check@v4
+      - name: setup Terraform
+        uses: hashicorp/setup-Terraform@v3
+        with:
+          Terraform_version: 1.5.7
+      - name: Terraform Format Check
+        run: Terraform fmt -Check
+      - name: Terraform init
+        run: Terraform init -backend=false
+      - name: Terraform validate
+        run: Terraform validate
+      
+
