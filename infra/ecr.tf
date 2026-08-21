@@ -7,7 +7,7 @@ variable "repository_name" {
 variable "image_tag_mutability" {
   description = "The tag of the image to use."
   type        = string
-  default     = "mutable"
+  default     = "MUTABLE"
 }
 variable "environment" {
   description = "The environment for the application."

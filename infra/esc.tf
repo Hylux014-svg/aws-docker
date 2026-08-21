@@ -90,7 +90,7 @@ module "ecs" {
       # Example image used requires access to write to root filesystem
       load_balancer = {
         service = {
-          target_group_arn = module.alb.target_groups["ecs_app"].arn
+          target_group_arn = module.alb.target_groups["esc_app"].arn
           container_name   = "ecs-sample"
           container_port   = var.app_port
         }

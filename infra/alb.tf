@@ -98,6 +98,6 @@ output "alb_security_group_id" {
 
 output "alb_target_group_arn" {
   description = "ALB tg arn"
-  value       = module.alb.target_groups["ecs_app"].arn
+  value       = module.alb.target_groups["esc_app"].arn
 }
 
