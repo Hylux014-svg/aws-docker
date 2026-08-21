@@ -10,7 +10,7 @@ This project provides a production-ready, highly available AWS containerized inf
 
 ##  Architecture
 
-![AWS Cloud-Native Architecture](./architecture.png)
+![AWS Cloud-Native Architecture](./architecture-aws.dot.png)
 
 *(The diagram above is auto-generated using the Python `diagrams` library)*
 
