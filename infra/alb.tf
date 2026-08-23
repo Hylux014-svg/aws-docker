@@ -50,13 +50,13 @@ module "alb" {
       port     = 80
       protocol = "HTTP"
       forward = {
-        target_group_key = "esc_app"
+        target_group_key = "ecs_app"
       }
     }
   }
 
   target_groups = {
-    esc_app = {
+    ecs_app = {
       name_prefix       = "app-"
       protocol          = "HTTP"
       port              = var.app_port
@@ -98,6 +98,6 @@ output "alb_security_group_id" {
 
 output "alb_target_group_arn" {
   description = "ALB tg arn"
-  value       = module.alb.target_groups["esc_app"].arn
+  value       = module.alb.target_groups["ecs_app"].arn
 }
 
